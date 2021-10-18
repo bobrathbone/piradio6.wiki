@@ -20,7 +20,7 @@ To download files from GitHub run:
 Run **setup.sh**. Do not use sudo. It only needs to be run once, thereafter it is only necessary to run build.sh.
 
     cd piradio6
-    ./setup.sh`
+    ./setup.sh
 
 Setup will install all of the necessary software build packages and finally calls the **build.sh** script
 
