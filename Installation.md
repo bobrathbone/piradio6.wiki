@@ -1,6 +1,6 @@
 # Installation
 ## Download the software from GitHub
-This installation procedure creates a Raspbian package using the file cloned from GitHub. 
+This installation procedure creates a Raspbian package using the files cloned from GitHub piradio6 repository. 
 There are several files and scripts required to build the radiod package.  
 You need to first download the Internet Radio package files from GitHub.  
 See https://github.com/bobrathbone/piradio6 
@@ -16,7 +16,8 @@ To download files from GitHub run:
     cd
     git clone https://github.com/bobrathbone/piradio6
 
-Run setup.sh. Do not use sudo. It only needs to be run once, thereafter it is only necessary to run build.sh.
+## Build the radiod Debian package
+Run **setup.sh**. Do not use sudo. It only needs to be run once, thereafter it is only necessary to run build.sh.
 
     cd piradio6
     ./setup.sh`
@@ -29,7 +30,10 @@ Setup will install all of the necessary software build packages and finally call
     not in ".." as indicated by the message above!
     Check using Lintian y/n: n
 
+## Install the radiod Debian package
 Now install the radiod_7.3_armhf.deb package with the following command:
 
     sudo dpkg -i radiod_7.3_armhf.deb
+
+This will now install the **radiod** Debian package and invoke the interactive radio and audio configuration script.
 
