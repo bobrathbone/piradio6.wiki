@@ -1,6 +1,6 @@
 # Welcome to the Bob Rathbone Raspberry Pi Internet Radio wiki!
 ## Under construction
-
+This Wiki is in the process of being updated. Come back often for changes.
 ## Features
 * Runs on Raspberry Pi OS (Previously Raspbian). Earlier versions not supported
 * Comprehensive Constructors Guide and Beginners Guide
