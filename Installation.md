@@ -10,20 +10,26 @@ See https://github.com/bobrathbone/piradio6
 * piradio.preinst – This is the script that runs before the package files are installed.
 * piradio.postinst – This is the script that runs after the package files are installed.
 * piradio.postrm – This is the script that runs if the package is removed to run clean-up tasks.
+
 To download files from GitHub run:
 
-`cd`
-
-`git clone https://github.com/bobrathbone/piradio6`
-
-
+    cd
+    git clone https://github.com/bobrathbone/piradio6
 
 Run setup.sh. Do not use sudo. It only needs to be run once, thereafter it is only necessary to run build.sh.
 
-`cd piradio6`
+    cd piradio6
+    ./setup.sh`
 
-`./setup.sh`
+Setup will install all of the necessary software build packages and finally calls the **build.sh** script
 
+    dpkg-deb: building package 'radiod' in '../radiod_7.3_armhf.deb'.
+    The package has been created.
+    Attention, the package has been created in the current directory,
+    not in ".." as indicated by the message above!
+    Check using Lintian y/n: n
 
+Now install the radiod_7.3_armhf.deb package with the following command:
 
-Note: Most build warnings can be ignored but you should check if these can be easily corrected. Any errors should be corrected.
+    sudo dpkg -i radiod_7.3_armhf.deb
+
