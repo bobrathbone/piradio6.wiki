@@ -3,7 +3,7 @@
 This Wiki is in the process of being updated. Come back often for changes.
 ## Description
 This software and hardware project is a feature rich implementation of an Internet Radio running on all models of the Raspberry Pi.
-It is based upon the Music Player Daemon (MPD) from [https://www.musicpd.org/](https://www.musicpd.org/) 
+It is based upon the Music Player Daemon (MPD) from [https://www.musicpd.org/](https://www.musicpd.org/). 
 The main documentation and software download will be found at [https://bobrathbone.com/raspberrypi/pi_internet_radio.html](https://bobrathbone.com/raspberrypi/pi_internet_radio.html) 
 ## Features
 * Runs on Raspberry Pi OS (Previously Raspbian). Earlier versions not supported
