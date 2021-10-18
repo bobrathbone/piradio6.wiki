@@ -1,8 +1,11 @@
 # Welcome to the Bob Rathbone Raspberry Pi Internet Radio wiki!
 ## Under construction
 This Wiki is in the process of being updated. Come back often for changes.
+## Description
+
 ## Features
 * Runs on Raspberry Pi OS (Previously Raspbian). Earlier versions not supported
+* Runs on all versions of the Raspberry Pi including the Pi Zero/w
 * Comprehensive Constructors Guide and Beginners Guide
 * Raspberry PI running standard Music Player Daemon (MPD) version 0.21.5. (Later versions (0.22.9) can be installed)
 * Supports all new board types, revision 3B, 3B+, 4B+ Rpi400 and Zero/W (Old version 1 Raspberry Pi's unsupported)
