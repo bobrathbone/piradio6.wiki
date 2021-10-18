@@ -17,7 +17,7 @@ To download files from GitHub run:
     git clone https://github.com/bobrathbone/piradio6
 
 ## Build the radiod Debian package
-Run **setup.sh**. Do not use sudo. It only needs to be run once, thereafter it is only necessary to run build.sh.
+Run **setup.sh**. Do not use sudo. It only needs to be run once, thereafter it is only necessary to run **build.sh**.
 
     cd piradio6
     chmod +x *.sh
@@ -31,10 +31,10 @@ Setup will install all of the necessary software build packages and finally call
     not in ".." as indicated by the message above!
     Check using Lintian y/n: n
 
-## Install the radiod Debian package
-Now install the radiod_7.3_armhf.deb package with the following command:
+## Install the **radiod** Debian package
+Now install the **radiod_7.3_armhf.deb** package with the following command:
 
     sudo dpkg -i radiod_7.3_armhf.deb
 
-This will now install the **radiod** Debian package and invoke the interactive radio and audio configuration script.
+This will now install the **radiod** Debian package and invoke the interactive radio and audio configuration scripts.
 
