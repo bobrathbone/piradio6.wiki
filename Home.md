@@ -23,3 +23,6 @@ The main documentation and software download will be found at [https://bobrathbo
 * Web interface using Snoopy and O!MPD
 * Fully integrated with MpDroid and mPod mobile apps.
 * Espeak support for blind or visually impaired persons
+## Technical support
+Please do not use GitHub for raising support issues. Please email bob@bobrathbone.com.
+See section called Technical Support in the Constructors Manual in the docs directory.
