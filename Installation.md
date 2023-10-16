@@ -25,16 +25,16 @@ Run **setup.sh**. Do not use sudo. It only needs to be run once, thereafter it i
 
 Setup will install all of the necessary software build packages and finally calls the **build.sh** script
 
-    dpkg-deb: building package 'radiod' in '../radiod_7.3_armhf.deb'.
+    dpkg-deb: building package 'radiod' in '../radiod_7.6_armhf.deb'.
     The package has been created.
     Attention, the package has been created in the current directory,
     not in ".." as indicated by the message above!
     Check using Lintian y/n: n
 
 ## Install the **radiod** Debian package
-Now install the **radiod_7.3_armhf.deb** package with the following command:
+Now install the **radiod_7.6_armhf.deb** package with the following command:
 
-    sudo dpkg -i radiod_7.3_armhf.deb
+    sudo dpkg -i radiod_7.6_armhf.deb
 
 This will now install the **radiod** Debian package and invoke the interactive radio and audio configuration scripts.
 
