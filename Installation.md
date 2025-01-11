@@ -32,9 +32,9 @@ Setup will install all of the necessary software build packages and finally call
     Check using Lintian y/n: n
 
 ## Install the **radiod** Debian package
-Now install the **radiod_7.6_armhf.deb** package with the following command:
+Now install the **radiod_7.8_armhf.deb** package with the following command:
 
-    sudo dpkg -i radiod_7.6_armhf.deb
+    sudo dpkg -i radiod_7.8_armhf.deb
 
 This will now install the **radiod** Debian package and invoke the interactive radio and audio configuration scripts.
 
