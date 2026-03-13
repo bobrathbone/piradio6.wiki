@@ -6,10 +6,11 @@ The main documentation and software download will be found at [https://bobrathbo
 You should download the tested release on the Bob Rathbone Web site and not from here. This is a repository for use by developers only and will not necessarily be in step with the official release. 
 ## Features
 * Runs on Raspberry Pi OS (Debian Bookworm and Trixie). Earlier versions not supported
+* Graphical version of the radio displays station and artist artwork
 * Comprehensive Constructors Guide and Beginners Guide
 * Raspberry PI running standard Music Player Daemon (MPD) version 0.24.4 and later
 * Supports all new board types, revision 3B, 3B+, 4B+ Rpi400 and Zero/W (Old version 1 Raspberry Pi's unsupported)
-* Supports the following displays: including LCDs, OLEDs, HDMI screens, Adafruit and Pimoroni products
+* Supports the following displays: including LCDs, OLEDs, HDMI screens, Adafruit, Osoyoo and Pimoroni products
 * User interfaces include push buttons, rotary encoders and touchscreens
 * Audio using on-board jack, most popular DACs, bonnets and Bluetooth speakers 
 * Clock display or Information display (IP address, hostname, versions)
